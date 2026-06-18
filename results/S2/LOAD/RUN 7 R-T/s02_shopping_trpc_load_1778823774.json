@@ -1,0 +1,528 @@
+{
+  "root_group": {
+    "name": "",
+    "path": "",
+    "id": "d41d8cd98f00b204e9800998ecf8427e",
+    "groups": [
+      {
+        "name": "browse",
+        "path": "::browse",
+        "id": "c62c581410cd619dd49525ef1ffbe4b0",
+        "groups": [],
+        "checks": [
+            {
+              "path": "::browse::browse: status 2xx",
+              "id": "c85978c414edc3052b4ae173aecc6e99",
+              "passes": 29363,
+              "fails": 0,
+              "name": "browse: status 2xx"
+            },
+            {
+              "name": "browse: duration < 600ms",
+              "path": "::browse::browse: duration < 600ms",
+              "id": "b534d029527624b0afe45b24609a39fd",
+              "passes": 29362,
+              "fails": 1
+            },
+            {
+              "name": "product_detail: status 2xx",
+              "path": "::browse::product_detail: status 2xx",
+              "id": "d1a8a09816361ee504afaa16996ac994",
+              "passes": 58726,
+              "fails": 0
+            },
+            {
+              "name": "product_detail: duration < 600ms",
+              "path": "::browse::product_detail: duration < 600ms",
+              "id": "7bd687e6f5d409935d157642ca84a2cd",
+              "passes": 58724,
+              "fails": 2
+            }
+          ]
+      },
+      {
+        "groups": [],
+        "checks": [
+            {
+              "id": "74a4ed78666167a57a186a71631a3ba0",
+              "passes": 88087,
+              "fails": 2,
+              "name": "cart_add: status 2xx",
+              "path": "::cart_operations::cart_add: status 2xx"
+            },
+            {
+              "name": "cart_add: duration < 1000ms",
+              "path": "::cart_operations::cart_add: duration < 1000ms",
+              "id": "6d1bab6216eb129938234cd65ab5e5f7",
+              "passes": 88089,
+              "fails": 0
+            },
+            {
+              "id": "64a9be2239eff8baf74bf53f53dc3286",
+              "passes": 58726,
+              "fails": 0,
+              "name": "cart_get: status 2xx",
+              "path": "::cart_operations::cart_get: status 2xx"
+            },
+            {
+              "path": "::cart_operations::cart_get: duration < 600ms",
+              "id": "3c430eb4b559df58899122c1a20c15fa",
+              "passes": 58725,
+              "fails": 1,
+              "name": "cart_get: duration < 600ms"
+            },
+            {
+              "name": "cart_update: status 2xx",
+              "path": "::cart_operations::cart_update: status 2xx",
+              "id": "6e88a347261f2ac3bc40a1ae9895ea1d",
+              "passes": 29363,
+              "fails": 0
+            },
+            {
+              "name": "cart_update: duration < 800ms",
+              "path": "::cart_operations::cart_update: duration < 800ms",
+              "id": "8417635dbc83973139150fdc0c2c97f3",
+              "passes": 29363,
+              "fails": 0
+            },
+            {
+              "name": "cart_remove: status 2xx",
+              "path": "::cart_operations::cart_remove: status 2xx",
+              "id": "78b16ecd15e9df0416e422689d182056",
+              "passes": 29362,
+              "fails": 1
+            },
+            {
+              "id": "3cf5aaf615dd2e9f8ee53407c2cc9607",
+              "passes": 29363,
+              "fails": 0,
+              "name": "cart_remove: duration < 800ms",
+              "path": "::cart_operations::cart_remove: duration < 800ms"
+            }
+          ],
+        "name": "cart_operations",
+        "path": "::cart_operations",
+        "id": "f903b883fe854bcde362171a3404776d"
+      }
+    ],
+    "checks": [
+      {
+        "name": "login: status 200",
+        "path": "::login: status 200",
+        "id": "4d9cb0041884c26a6b714904c7aba027",
+        "passes": 300,
+        "fails": 0
+      },
+      {
+        "passes": 29363,
+        "fails": 0,
+        "name": "cart_clear: status 2xx",
+        "path": "::cart_clear: status 2xx",
+        "id": "e55f28abbbb45165b79d43dd70445b03"
+      },
+      {
+        "name": "cart_clear: duration < 600ms",
+        "path": "::cart_clear: duration < 600ms",
+        "id": "9fae51c554f6d0a0cddbd810c83ce32b",
+        "passes": 29363,
+        "fails": 0
+      }
+    ]
+  },
+  "options": {
+    "summaryTrendStats": [
+      "avg",
+      "min",
+      "med",
+      "max",
+      "p(90)",
+      "p(95)",
+      "p(99)"
+    ],
+    "summaryTimeUnit": "",
+    "noColor": false
+  },
+  "state": {
+    "isStdOutTTY": true,
+    "isStdErrTTY": true,
+    "testRunDurationMs": 2171134.3985
+  },
+  "metrics": {
+    "vus_max": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "value": 300,
+        "min": 300,
+        "max": 300
+      }
+    },
+    "iteration_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 17522.6358,
+        "p(90)": 15055.51266,
+        "p(95)": 15368.91052,
+        "p(99)": 15946.932732000001,
+        "avg": 13967.87411741636,
+        "min": 10571.3126,
+        "med": 13962.3678
+      }
+    },
+    "latency_browse": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 25.6676,
+        "med": 31.5666,
+        "max": 696.2082,
+        "p(90)": 44.93055999999999,
+        "p(95)": 59.301919999999996,
+        "p(99)": 114.4501620000001,
+        "avg": 36.21685266151282
+      },
+      "thresholds": {
+        "p(95)<600": {
+          "ok": true
+        }
+      }
+    },
+    "group_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 2587.9584,
+        "med": 6137.79375,
+        "max": 10389.178,
+        "p(90)": 8297.71755,
+        "p(95)": 8556.09135,
+        "p(99)": 9013.869625,
+        "avg": 6209.222605902006
+      }
+    },
+    "http_req_duration{expected_response:true}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "med": 35.6252,
+        "max": 722.7869,
+        "p(90)": 56.9948,
+        "p(95)": 74.6175,
+        "p(99)": 135.1503699999997,
+        "avg": 41.61765579060275,
+        "min": 25.3324
+      }
+    },
+    "http_req_waiting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 41.429688932982984,
+        "min": 7.1095,
+        "med": 35.4416,
+        "max": 614.9561,
+        "p(90)": 56.8219,
+        "p(95)": 74.46114999999998,
+        "p(99)": 134.85453400000003
+      }
+    },
+    "functional_error_rate": {
+      "values": {
+        "rate": 0.00000928812698727217,
+        "passes": 3,
+        "fails": 322990
+      },
+      "thresholds": {
+        "rate<0.01": {
+          "ok": true
+        }
+      },
+      "type": "rate",
+      "contains": "default"
+    },
+    "http_req_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "med": 35.6251,
+        "max": 722.7869,
+        "p(90)": 56.994470000000014,
+        "p(95)": 74.61740999999998,
+        "p(99)": 135.1499890000001,
+        "avg": 41.61745839854669,
+        "min": 7.1095
+      },
+      "thresholds": {
+        "p(50)<500": {
+          "ok": true
+        },
+        "p(95)<1000": {
+          "ok": true
+        },
+        "p(99)<3000": {
+          "ok": true
+        }
+      }
+    },
+    "http_reqs": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 323294,
+        "rate": 148.90556762555022
+      }
+    },
+    "latency_login": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 350.47,
+        "min": 329,
+        "med": 348,
+        "max": 675,
+        "p(90)": 363.1,
+        "p(95)": 371,
+        "p(99)": 381.01
+      },
+      "thresholds": {
+        "p(95)<3000": {
+          "ok": true
+        }
+      }
+    },
+    "latency_cart_get": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(95)": 67.36567500000001,
+        "p(99)": 124.437275,
+        "avg": 39.24726679154049,
+        "min": 26.6643,
+        "med": 33.703599999999994,
+        "max": 678.9206,
+        "p(90)": 51.58295
+      },
+      "thresholds": {
+        "p(95)<600": {
+          "ok": true
+        }
+      }
+    },
+    "sla_breach_rate": {
+      "thresholds": {
+        "rate<0.05": {
+          "ok": true
+        }
+      },
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0.000012384169316362894,
+        "passes": 4,
+        "fails": 322989
+      }
+    },
+    "http_req_sending": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 0,
+        "med": 0,
+        "max": 687.4981,
+        "p(90)": 0,
+        "p(95)": 0,
+        "p(99)": 0,
+        "avg": 0.009066796476272374
+      }
+    },
+    "latency_cart_update": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 45.855888969110744,
+        "min": 29.2784,
+        "med": 38.6641,
+        "max": 377.4034,
+        "p(90)": 64.61616000000001,
+        "p(95)": 82.77230999999998,
+        "p(99)": 144.60724600000003
+      },
+      "thresholds": {
+        "p(95)<800": {
+          "ok": true
+        }
+      }
+    },
+    "payload_size_bytes": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 10670,
+        "p(90)": 10670,
+        "p(95)": 10670,
+        "p(99)": 10670,
+        "avg": 10233.936825256274,
+        "min": 9667,
+        "med": 10295
+      }
+    },
+    "iterations": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 29363,
+        "rate": 13.52426640206447
+      }
+    },
+    "request_errors": {
+      "contains": "default",
+      "values": {
+        "count": 3,
+        "rate": 0.0013817661412728062
+      },
+      "type": "counter"
+    },
+    "latency_cart_add": {
+      "values": {
+        "p(99)": 139.2414279999993,
+        "avg": 45.84989539556639,
+        "min": 24.9487,
+        "med": 38.8263,
+        "max": 374.4335,
+        "p(90)": 64.74257999999999,
+        "p(95)": 83.05724
+      },
+      "thresholds": {
+        "p(95)<1000": {
+          "ok": true
+        }
+      },
+      "type": "trend",
+      "contains": "time"
+    },
+    "checks": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0.9999891688818882,
+        "passes": 646279,
+        "fails": 7
+      }
+    },
+    "vus": {
+      "contains": "default",
+      "values": {
+        "value": 2,
+        "min": 1,
+        "max": 300
+      },
+      "type": "gauge"
+    },
+    "latency_cart_remove": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(95)": 79.01121999999995,
+        "p(99)": 134.3003720000002,
+        "avg": 43.96913799679872,
+        "min": 7.1095,
+        "med": 37.4187,
+        "max": 424.7693,
+        "p(90)": 60.702639999999995
+      },
+      "thresholds": {
+        "p(95)<800": {
+          "ok": true
+        }
+      }
+    },
+    "http_req_receiving": {
+      "values": {
+        "min": 0,
+        "med": 0,
+        "max": 2.4645,
+        "p(90)": 0.7744,
+        "p(95)": 0.9041,
+        "p(99)": 1.0524,
+        "avg": 0.17870266908758067
+      },
+      "type": "trend",
+      "contains": "time"
+    },
+    "data_sent": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 218625130,
+        "rate": 100696.26742178854
+      }
+    },
+    "http_req_failed": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "passes": 3,
+        "fails": 323291,
+        "rate": 0.000009279479359344745
+      },
+      "thresholds": {
+        "rate<0.01": {
+          "ok": true
+        }
+      }
+    },
+    "http_req_connecting": {
+      "contains": "time",
+      "values": {
+        "med": 0,
+        "max": 1027.579,
+        "p(90)": 0,
+        "p(95)": 0,
+        "p(99)": 0,
+        "avg": 0.11083015335886205,
+        "min": 0
+      },
+      "type": "trend"
+    },
+    "http_req_tls_handshaking": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "med": 0,
+        "max": 69.0943,
+        "p(90)": 0,
+        "p(95)": 0,
+        "p(99)": 0,
+        "avg": 0.08029654215667476,
+        "min": 0
+      }
+    },
+    "http_req_blocked": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 0.1993886917171368,
+        "min": 0,
+        "med": 0,
+        "max": 1055.2391,
+        "p(90)": 0,
+        "p(95)": 0,
+        "p(99)": 0
+      }
+    },
+    "data_received": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 1172829242,
+        "rate": 540191.9120300834
+      }
+    }
+  },
+  "setup_data": {
+    "apiType": "trpc",
+    "startTime": "2026-05-15T05:43:17.074Z",
+    "testType": "load"
+  }
+}

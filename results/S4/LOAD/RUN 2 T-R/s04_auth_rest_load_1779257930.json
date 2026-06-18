@@ -1,0 +1,550 @@
+{
+  "setup_data": {
+    "apiType": "rest"
+  },
+  "root_group": {
+    "name": "",
+    "path": "",
+    "id": "d41d8cd98f00b204e9800998ecf8427e",
+    "groups": [
+      {
+        "id": "5c0f8025f7e0b6654089e5b00e950f1a",
+        "groups": [],
+        "checks": [
+            {
+              "path": "::setup::login: status 200",
+              "id": "638c85000baaeede3d6e857733f783df",
+              "passes": 1,
+              "fails": 0,
+              "name": "login: status 200"
+            }
+          ],
+        "name": "setup",
+        "path": "::setup"
+      },
+      {
+        "path": "::Login",
+        "id": "3be6f351497d03a0d837b765965c8d50",
+        "groups": [],
+        "checks": [
+            {
+              "id": "dcedca8afb5becfd5f8d38a5b7cfd3df",
+              "passes": 23362,
+              "fails": 39,
+              "name": "s04_login: status 2xx",
+              "path": "::Login::s04_login: status 2xx"
+            },
+            {
+              "name": "s04_login: duration < 1500ms",
+              "path": "::Login::s04_login: duration < 1500ms",
+              "id": "b98de532599a46d823cf258712d69392",
+              "passes": 929,
+              "fails": 22472
+            }
+          ],
+        "name": "Login"
+      },
+      {
+        "groups": [],
+        "checks": [
+            {
+              "name": "s04_me: status 2xx",
+              "path": "::Get Me::s04_me: status 2xx",
+              "id": "69638b0367ef640f66c26af6c39444a8",
+              "passes": 23345,
+              "fails": 56
+            },
+            {
+              "name": "s04_me: duration < 500ms",
+              "path": "::Get Me::s04_me: duration < 500ms",
+              "id": "a2c7f1ceda330e72595c5e19b9fd8e77",
+              "passes": 23376,
+              "fails": 25
+            },
+            {
+              "name": "s04_me: id ada",
+              "path": "::Get Me::s04_me: id ada",
+              "id": "d5bdf314879b5e66beb3753fe56ef29a",
+              "passes": 23345,
+              "fails": 56
+            },
+            {
+              "fails": 56,
+              "name": "s04_me: email ada",
+              "path": "::Get Me::s04_me: email ada",
+              "id": "2aad8c27b5fd187454be11757a2f586f",
+              "passes": 23345
+            },
+            {
+              "passes": 23345,
+              "fails": 56,
+              "name": "s04_me: role ada",
+              "path": "::Get Me::s04_me: role ada",
+              "id": "e3e9b79a00aea04ffc2b2a78d92d6851"
+            }
+          ],
+        "name": "Get Me",
+        "path": "::Get Me",
+        "id": "52f0efd9a096336eb77eebe02283a2a2"
+      },
+      {
+        "name": "Refresh Token",
+        "path": "::Refresh Token",
+        "id": "3be35da5fe2a4d6e2972aee583c2a378",
+        "groups": [],
+        "checks": [
+            {
+              "name": "s04_refresh: status 2xx",
+              "path": "::Refresh Token::s04_refresh: status 2xx",
+              "id": "39cf092354fc4334f6b2a634387bcde0",
+              "passes": 23347,
+              "fails": 54
+            },
+            {
+              "name": "s04_refresh: duration < 1000ms",
+              "path": "::Refresh Token::s04_refresh: duration < 1000ms",
+              "id": "03e979abd77b70dab503b3c39d43c454",
+              "passes": 23381,
+              "fails": 20
+            }
+          ]
+      },
+      {
+        "checks": [
+          {
+            "name": "s04_invalid_login: return 4xx",
+            "path": "::Invalid Login (Negative Path)::s04_invalid_login: return 4xx",
+            "id": "9ce32a0047a71c7395baa8890bcc859f",
+            "passes": 7009,
+            "fails": 8
+          }
+        ],
+        "name": "Invalid Login (Negative Path)",
+        "path": "::Invalid Login (Negative Path)",
+        "id": "24c7da98c3f4cbb72f375cc1a5fef1e1",
+        "groups": []
+      },
+      {
+        "name": "Logout",
+        "path": "::Logout",
+        "id": "2958cd095d596e760ce0636ac19c8a6a",
+        "groups": [],
+        "checks": [
+            {
+              "name": "s04_logout: status 2xx",
+              "path": "::Logout::s04_logout: status 2xx",
+              "id": "7ac625ffa26dc953c4797b7a07fb3ace",
+              "passes": 23339,
+              "fails": 62
+            },
+            {
+              "path": "::Logout::s04_logout: duration < 1000ms",
+              "id": "24806d8ba64789aa93476e87ea3ef57b",
+              "passes": 23378,
+              "fails": 23,
+              "name": "s04_logout: duration < 1000ms"
+            }
+          ]
+      }
+    ],
+    "checks": []
+  },
+  "options": {
+    "summaryTimeUnit": "",
+    "noColor": false,
+    "summaryTrendStats": [
+      "avg",
+      "p(50)",
+      "p(90)",
+      "p(95)",
+      "p(99)",
+      "max"
+    ]
+  },
+  "state": {
+    "isStdOutTTY": true,
+    "isStdErrTTY": true,
+    "testRunDurationMs": 2161757.6045
+  },
+  "metrics": {
+    "s04_refresh_func_err_rate": {
+      "thresholds": {
+        "rate<0.02": {
+          "ok": true
+        }
+      },
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0.0023075936925772405,
+        "passes": 54,
+        "fails": 23347
+      }
+    },
+    "s04_refresh_sla_breach_rate": {
+      "values": {
+        "fails": 23381,
+        "rate": 0.0008546643305841631,
+        "passes": 20
+      },
+      "type": "rate",
+      "contains": "default"
+    },
+    "s04_login_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(50)": 5857.8808,
+        "p(90)": 8326.8599,
+        "p(95)": 8506.7075,
+        "p(99)": 8935.7551,
+        "max": 60000.779,
+        "avg": 5534.4206130550365
+      },
+      "thresholds": {
+        "p(95)<1500": {
+          "ok": false
+        },
+        "p(99)<3000": {
+          "ok": false
+        }
+      }
+    },
+    "http_req_tls_handshaking": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(95)": 0,
+        "p(99)": 0,
+        "max": 155.4097,
+        "avg": 0.06573873865815964,
+        "p(50)": 0,
+        "p(90)": 0
+      }
+    },
+    "checks": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0.9132961967106482,
+        "passes": 241502,
+        "fails": 22927
+      }
+    },
+    "vus_max": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "max": 150,
+        "value": 150,
+        "min": 150
+      }
+    },
+    "http_req_failed": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0.07183248362700377,
+        "passes": 7228,
+        "fails": 93395
+      },
+      "thresholds": {
+        "rate<0.01": {
+          "ok": false
+        }
+      }
+    },
+    "s04_login_sla_breach_rate": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0.9603008418443656,
+        "passes": 22472,
+        "fails": 929
+      }
+    },
+    "s04_me_sla_breach_rate": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0.001068330413230204,
+        "passes": 25,
+        "fails": 23376
+      }
+    },
+    "http_req_receiving": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(99)": 11.375039999999997,
+        "max": 20.4613,
+        "avg": 0.9758946513222618,
+        "p(50)": 0.327,
+        "p(90)": 2.6380400000000024,
+        "p(95)": 5.829959999999998
+      }
+    },
+    "s04_me_func_err_rate": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0.0023930601256356566,
+        "passes": 56,
+        "fails": 23345
+      }
+    },
+    "http_req_blocked": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 0.1276033163392067,
+        "p(50)": 0,
+        "p(90)": 0,
+        "p(95)": 0,
+        "p(99)": 0,
+        "max": 252.9998
+      }
+    },
+    "s04_me_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 80.8634063971626,
+        "p(50)": 34.9508,
+        "p(90)": 45.545,
+        "p(95)": 48.8936,
+        "p(99)": 65.5899,
+        "max": 60000.7345
+      },
+      "thresholds": {
+        "p(95)<500": {
+          "ok": true
+        },
+        "p(99)<1000": {
+          "ok": true
+        }
+      }
+    },
+    "iteration_duration": {
+      "values": {
+        "max": 79541.4262,
+        "avg": 9901.716608495371,
+        "p(50)": 8967.589,
+        "p(90)": 16036.811,
+        "p(95)": 19197.812,
+        "p(99)": 20349.7285
+      },
+      "type": "trend",
+      "contains": "time"
+    },
+    "http_req_sending": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 10.6128,
+        "avg": 0.004337209186766448,
+        "p(50)": 0,
+        "p(90)": 0,
+        "p(95)": 0,
+        "p(99)": 0
+      }
+    },
+    "http_req_waiting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 1727.7968854953779,
+        "p(50)": 41.3219,
+        "p(90)": 6538.164900000002,
+        "p(95)": 8164.591969999998,
+        "p(99)": 8625.55277,
+        "max": 60000.9983
+      }
+    },
+    "s04_invalid_login_correct_rate": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0.9988599116431524,
+        "passes": 7009,
+        "fails": 8
+      },
+      "thresholds": {
+        "rate>0.98": {
+          "ok": true
+        }
+      }
+    },
+    "iterations": {
+      "contains": "default",
+      "values": {
+        "rate": 10.824987940964128,
+        "count": 23401
+      },
+      "type": "counter"
+    },
+    "s04_logout_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(99)": 75.8131,
+        "max": 60000.9983,
+        "avg": 79.56031206358712,
+        "p(50)": 37.8901,
+        "p(90)": 49.1552,
+        "p(95)": 53.5226
+      }
+    },
+    "s04_login_func_err_rate": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "fails": 23362,
+        "rate": 0.001666595444639118,
+        "passes": 39
+      },
+      "thresholds": {
+        "rate<0.02": {
+          "ok": true
+        }
+      }
+    },
+    "vus": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "value": 3,
+        "min": 0,
+        "max": 150
+      }
+    },
+    "data_sent": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 53761064,
+        "rate": 24869.145314020796
+      }
+    },
+    "s04_refresh_errors": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 54,
+        "rate": 0.024979673894793507
+      }
+    },
+    "data_received": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 148022262,
+        "rate": 68473.10803573491
+      }
+    },
+    "group_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 2302.7956202264054,
+        "p(50)": 814.9073,
+        "p(90)": 7072.174,
+        "p(95)": 8627.8912,
+        "p(99)": 9160.431180000001,
+        "max": 60817.9778
+      }
+    },
+    "s04_refresh_duration": {
+      "values": {
+        "avg": 77.13520926028811,
+        "p(50)": 40.6336,
+        "p(90)": 51.4145,
+        "p(95)": 55.5996,
+        "p(99)": 76.1367,
+        "max": 60000.1761
+      },
+      "thresholds": {
+        "p(99)<2000": {
+          "ok": true
+        },
+        "p(95)<1000": {
+          "ok": true
+        }
+      },
+      "type": "trend",
+      "contains": "time"
+    },
+    "http_req_connecting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(99)": 0,
+        "max": 113.4085,
+        "avg": 0.06090016994126598,
+        "p(50)": 0,
+        "p(90)": 0,
+        "p(95)": 0
+      }
+    },
+    "s04_logout_func_err_rate": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0.0026494594248109055,
+        "passes": 62,
+        "fails": 23339
+      }
+    },
+    "http_req_duration{expected_response:true}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(90)": 6132.201180000002,
+        "p(95)": 8078.457070000001,
+        "p(99)": 8568.060144,
+        "max": 59768.7332,
+        "avg": 1435.2525762449889,
+        "p(50)": 40.8927
+      }
+    },
+    "s04_login_errors": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 39,
+        "rate": 0.0180408755906842
+      }
+    },
+    "http_reqs": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 100623,
+        "rate": 46.54684678362606
+      }
+    },
+    "http_req_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(95)": 8166.625039999999,
+        "p(99)": 8626.652484,
+        "max": 60000.9983,
+        "avg": 1728.777117355883,
+        "p(50)": 42.0591,
+        "p(90)": 6540.67808
+      },
+      "thresholds": {
+        "p(50)<500": {
+          "ok": true
+        },
+        "p(95)<1000": {
+          "ok": false
+        },
+        "p(99)<3000": {
+          "ok": false
+        }
+      }
+    }
+  }
+}
